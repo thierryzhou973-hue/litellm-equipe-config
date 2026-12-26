@@ -1,0 +1,1090 @@
+model_list:
+  - model_name: fort
+    litellm_params:
+      model: openai/claude-opus-5-6
+      api_base: http://127.0.0.1:8791/p/abhibots/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: fort-abhibots
+  - model_name: volume
+    litellm_params:
+      model: openai/claude-opus-5-6
+      api_base: http://127.0.0.1:8791/p/abhibots/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: volume-abhibots
+  - model_name: tout
+    litellm_params:
+      model: openai/claude-opus-5-6
+      api_base: http://127.0.0.1:8791/p/abhibots/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: tout-abhibots
+  - model_name: fort
+    litellm_params:
+      model: openai/claude-fable-5-1
+      api_base: http://127.0.0.1:8791/p/llmflux-fable/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: fort-llmflux-fable
+  - model_name: volume
+    litellm_params:
+      model: openai/claude-fable-5-1
+      api_base: http://127.0.0.1:8791/p/llmflux-fable/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: volume-llmflux-fable
+  - model_name: tout
+    litellm_params:
+      model: openai/claude-fable-5-1
+      api_base: http://127.0.0.1:8791/p/llmflux-fable/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: tout-llmflux-fable
+  - model_name: fort
+    litellm_params:
+      model: openai/claude-fable-5.2
+      api_base: http://127.0.0.1:8791/p/bansos/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: fort-bansos
+  - model_name: volume
+    litellm_params:
+      model: openai/claude-fable-5.2
+      api_base: http://127.0.0.1:8791/p/bansos/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: volume-bansos
+  - model_name: tout
+    litellm_params:
+      model: openai/claude-fable-5.2
+      api_base: http://127.0.0.1:8791/p/bansos/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: tout-bansos
+  - model_name: code
+    litellm_params:
+      model: openai/deepseek-v4.1-flash
+      api_base: http://127.0.0.1:8791/p/freepi/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: code-freepi
+  - model_name: volume
+    litellm_params:
+      model: openai/deepseek-v4.1-flash
+      api_base: http://127.0.0.1:8791/p/freepi/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: volume-freepi
+  - model_name: tout
+    litellm_params:
+      model: openai/deepseek-v4.1-flash
+      api_base: http://127.0.0.1:8791/p/freepi/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: tout-freepi
+  - model_name: code
+    litellm_params:
+      model: openai/~moonshotai/kimi-pro-latest
+      api_base: http://127.0.0.1:8791/p/openrouter/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: code-openrouter
+  - model_name: volume
+    litellm_params:
+      model: openai/~moonshotai/kimi-pro-latest
+      api_base: http://127.0.0.1:8791/p/openrouter/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: volume-openrouter
+  - model_name: tout
+    litellm_params:
+      model: openai/~moonshotai/kimi-pro-latest
+      api_base: http://127.0.0.1:8791/p/openrouter/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: tout-openrouter
+  - model_name: code
+    litellm_params:
+      model: openai/free/deepseek-v4-pro-0813
+      api_base: http://127.0.0.1:8791/p/apinex/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: code-apinex
+  - model_name: volume
+    litellm_params:
+      model: openai/free/deepseek-v4-pro-0813
+      api_base: http://127.0.0.1:8791/p/apinex/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: volume-apinex
+  - model_name: tout
+    litellm_params:
+      model: openai/free/deepseek-v4-pro-0813
+      api_base: http://127.0.0.1:8791/p/apinex/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: tout-apinex
+  - model_name: code
+    litellm_params:
+      model: openai/openai/gpt-oss-120b
+      api_base: http://127.0.0.1:8791/p/groq/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: code-groq
+  - model_name: volume
+    litellm_params:
+      model: openai/openai/gpt-oss-120b
+      api_base: http://127.0.0.1:8791/p/groq/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: volume-groq
+  - model_name: tout
+    litellm_params:
+      model: openai/openai/gpt-oss-120b
+      api_base: http://127.0.0.1:8791/p/groq/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: tout-groq
+  - model_name: volume
+    litellm_params:
+      model: openai/zai-org/glm-5.3-flash
+      api_base: http://127.0.0.1:8791/p/munito/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: volume-munito
+  - model_name: tout
+    litellm_params:
+      model: openai/zai-org/glm-5.3-flash
+      api_base: http://127.0.0.1:8791/p/munito/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: tout-munito
+  - model_name: volume
+    litellm_params:
+      model: openai/glm-5.3-flash-free
+      api_base: http://127.0.0.1:8791/p/nararouter/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: volume-nararouter
+  - model_name: tout
+    litellm_params:
+      model: openai/glm-5.3-flash-free
+      api_base: http://127.0.0.1:8791/p/nararouter/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: tout-nararouter
+  - model_name: volume
+    litellm_params:
+      model: openai/deepseek-v4.1-flash-free
+      api_base: http://127.0.0.1:8791/p/100milionseek/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: volume-100milionseek
+  - model_name: tout
+    litellm_params:
+      model: openai/deepseek-v4.1-flash-free
+      api_base: http://127.0.0.1:8791/p/100milionseek/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: tout-100milionseek
+  - model_name: volume
+    litellm_params:
+      model: openai/qwen/qwen4-35b-a3b
+      api_base: http://127.0.0.1:8791/p/kitani/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: volume-kitani
+  - model_name: tout
+    litellm_params:
+      model: openai/qwen/qwen4-35b-a3b
+      api_base: http://127.0.0.1:8791/p/kitani/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: tout-kitani
+  - model_name: volume
+    litellm_params:
+      model: openai/raon-1-mini
+      api_base: http://127.0.0.1:8791/p/raon/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: volume-raon
+  - model_name: tout
+    litellm_params:
+      model: openai/raon-1-mini
+      api_base: http://127.0.0.1:8791/p/raon/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: tout-raon
+  - model_name: code
+    litellm_params:
+      model: openai/nvidia/nemotron-3-ultra-550b-a55b
+      api_base: http://127.0.0.1:8791/p/nvidia/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: code-nvidia
+  - model_name: volume
+    litellm_params:
+      model: openai/nvidia/nemotron-3-ultra-550b-a55b
+      api_base: http://127.0.0.1:8791/p/nvidia/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: volume-nvidia
+  - model_name: tout
+    litellm_params:
+      model: openai/nvidia/nemotron-3-ultra-550b-a55b
+      api_base: http://127.0.0.1:8791/p/nvidia/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: tout-nvidia
+  - model_name: volume
+    litellm_params:
+      model: openai/deepseek-v4.1-flash
+      api_base: http://127.0.0.1:8791/p/tokenrouter/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: volume-tokenrouter
+  - model_name: tout
+    litellm_params:
+      model: openai/deepseek-v4.1-flash
+      api_base: http://127.0.0.1:8791/p/tokenrouter/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: tout-tokenrouter
+  - model_name: volume
+    litellm_params:
+      model: openai/deepseek-v4.1-flash
+      api_base: http://127.0.0.1:8791/p/malibu/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: volume-malibu
+  - model_name: tout
+    litellm_params:
+      model: openai/deepseek-v4.1-flash
+      api_base: http://127.0.0.1:8791/p/malibu/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: tout-malibu
+  - model_name: volume
+    litellm_params:
+      model: openai/qwen/qwen4-35b-a3b-uncensored
+      api_base: http://127.0.0.1:8791/p/inferway/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: volume-inferway
+  - model_name: tout
+    litellm_params:
+      model: openai/qwen/qwen4-35b-a3b-uncensored
+      api_base: http://127.0.0.1:8791/p/inferway/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: tout-inferway
+  - model_name: volume
+    litellm_params:
+      model: openai/deepseek-v4.1-flash
+      api_base: http://127.0.0.1:8791/p/runcrate/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: volume-runcrate
+  - model_name: tout
+    litellm_params:
+      model: openai/deepseek-v4.1-flash
+      api_base: http://127.0.0.1:8791/p/runcrate/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: tout-runcrate
+  - model_name: volume
+    litellm_params:
+      model: openai/gemini/gemma-4-31b
+      api_base: http://127.0.0.1:8791/p/opper/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: volume-opper
+  - model_name: tout
+    litellm_params:
+      model: openai/gemini/gemma-4-31b
+      api_base: http://127.0.0.1:8791/p/opper/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: tout-opper
+  - model_name: volume
+    litellm_params:
+      model: openai/deepseek-v4.1-flash
+      api_base: http://127.0.0.1:8791/p/experientiallabs/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: volume-experientiallabs
+  - model_name: tout
+    litellm_params:
+      model: openai/deepseek-v4.1-flash
+      api_base: http://127.0.0.1:8791/p/experientiallabs/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: tout-experientiallabs
+  - model_name: volume
+    litellm_params:
+      model: openai/deepseek-v4.1-flash
+      api_base: http://127.0.0.1:8791/p/capriole/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: volume-capriole
+  - model_name: tout
+    litellm_params:
+      model: openai/deepseek-v4.1-flash
+      api_base: http://127.0.0.1:8791/p/capriole/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: tout-capriole
+  - model_name: volume
+    litellm_params:
+      model: openai/deepseek-v4.1-flash
+      api_base: http://127.0.0.1:8791/p/cccode/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: volume-cccode
+  - model_name: tout
+    litellm_params:
+      model: openai/deepseek-v4.1-flash
+      api_base: http://127.0.0.1:8791/p/cccode/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: tout-cccode
+  - model_name: code
+    litellm_params:
+      model: openai/deepseek-v4.1-flash
+      api_base: http://127.0.0.1:8791/p/ccode/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: code-ccode
+  - model_name: volume
+    litellm_params:
+      model: openai/deepseek-v4.1-flash
+      api_base: http://127.0.0.1:8791/p/ccode/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: volume-ccode
+  - model_name: tout
+    litellm_params:
+      model: openai/deepseek-v4.1-flash
+      api_base: http://127.0.0.1:8791/p/ccode/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: tout-ccode
+  - model_name: code
+    litellm_params:
+      model: openai/deepseek-v4.1-flash
+      api_base: http://127.0.0.1:8791/p/howtofix/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: code-howtofix
+  - model_name: volume
+    litellm_params:
+      model: openai/deepseek-v4.1-flash
+      api_base: http://127.0.0.1:8791/p/howtofix/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: volume-howtofix
+  - model_name: tout
+    litellm_params:
+      model: openai/deepseek-v4.1-flash
+      api_base: http://127.0.0.1:8791/p/howtofix/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: tout-howtofix
+  - model_name: volume
+    litellm_params:
+      model: openai/kado
+      api_base: http://127.0.0.1:8791/p/kado/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: volume-kado
+  - model_name: tout
+    litellm_params:
+      model: openai/kado
+      api_base: http://127.0.0.1:8791/p/kado/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: tout-kado
+  - model_name: volume
+    litellm_params:
+      model: openai/deepseek-v4.1-flash
+      api_base: http://127.0.0.1:8791/p/megaseek/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: volume-megaseek
+  - model_name: tout
+    litellm_params:
+      model: openai/deepseek-v4.1-flash
+      api_base: http://127.0.0.1:8791/p/megaseek/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: tout-megaseek
+  - model_name: code
+    litellm_params:
+      model: openai/gpt-5.2:free
+      api_base: http://127.0.0.1:8791/p/poixe/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: code-poixe
+  - model_name: volume
+    litellm_params:
+      model: openai/gpt-5.2:free
+      api_base: http://127.0.0.1:8791/p/poixe/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: volume-poixe
+  - model_name: tout
+    litellm_params:
+      model: openai/gpt-5.2:free
+      api_base: http://127.0.0.1:8791/p/poixe/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: tout-poixe
+  - model_name: code
+    litellm_params:
+      model: openai/qwen/qwen3.8-max:free
+      api_base: http://127.0.0.1:8791/p/xkiro/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: code-xkiro
+  - model_name: volume
+    litellm_params:
+      model: openai/qwen/qwen3.8-max:free
+      api_base: http://127.0.0.1:8791/p/xkiro/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: volume-xkiro
+  - model_name: tout
+    litellm_params:
+      model: openai/qwen/qwen3.8-max:free
+      api_base: http://127.0.0.1:8791/p/xkiro/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: tout-xkiro
+  - model_name: code
+    litellm_params:
+      model: openai/deepseek-v4.1-flash:free
+      api_base: http://127.0.0.1:8791/p/tokenharbor/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: code-tokenharbor
+  - model_name: volume
+    litellm_params:
+      model: openai/deepseek-v4.1-flash:free
+      api_base: http://127.0.0.1:8791/p/tokenharbor/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: volume-tokenharbor
+  - model_name: tout
+    litellm_params:
+      model: openai/deepseek-v4.1-flash:free
+      api_base: http://127.0.0.1:8791/p/tokenharbor/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: tout-tokenharbor
+  - model_name: volume
+    litellm_params:
+      model: openai/sponsored/minimax/minimax-m4
+      api_base: http://127.0.0.1:8791/p/sponsoredtokens/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: volume-sponsoredtokens
+  - model_name: tout
+    litellm_params:
+      model: openai/sponsored/minimax/minimax-m4
+      api_base: http://127.0.0.1:8791/p/sponsoredtokens/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: tout-sponsoredtokens
+  - model_name: volume
+    litellm_params:
+      model: openai/hy4.1-flash-free
+      api_base: http://127.0.0.1:8791/p/apmix2/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: volume-apmix2
+  - model_name: tout
+    litellm_params:
+      model: openai/hy4.1-flash-free
+      api_base: http://127.0.0.1:8791/p/apmix2/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: tout-apmix2
+  - model_name: volume
+    litellm_params:
+      model: openai/deepseek/deepseek-v4.1-flash-1214
+      api_base: http://127.0.0.1:8791/p/dlnew/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: volume-dlnew
+  - model_name: tout
+    litellm_params:
+      model: openai/deepseek/deepseek-v4.1-flash-1214
+      api_base: http://127.0.0.1:8791/p/dlnew/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: tout-dlnew
+  - model_name: volume
+    litellm_params:
+      model: openai/qwen4-35b-a3b-abliterated:free
+      api_base: http://127.0.0.1:8791/p/uncensoredlabs/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: volume-uncensoredlabs
+  - model_name: tout
+    litellm_params:
+      model: openai/qwen4-35b-a3b-abliterated:free
+      api_base: http://127.0.0.1:8791/p/uncensoredlabs/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: tout-uncensoredlabs
+  - model_name: volume
+    litellm_params:
+      model: openai/deepseek-v4.1-flash-1214
+      api_base: http://127.0.0.1:8791/p/zro/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: volume-zro
+  - model_name: tout
+    litellm_params:
+      model: openai/deepseek-v4.1-flash-1214
+      api_base: http://127.0.0.1:8791/p/zro/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: tout-zro
+  - model_name: volume
+    litellm_params:
+      model: openai/officina-deepseek-v4-1-flash-1214-uncensored
+      api_base: http://127.0.0.1:8791/p/quotum/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: volume-quotum
+  - model_name: tout
+    litellm_params:
+      model: openai/officina-deepseek-v4-1-flash-1214-uncensored
+      api_base: http://127.0.0.1:8791/p/quotum/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: tout-quotum
+  - model_name: volume
+    litellm_params:
+      model: openai/coding-router-preview
+      api_base: http://127.0.0.1:8791/p/arena/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: volume-arena
+  - model_name: tout
+    litellm_params:
+      model: openai/coding-router-preview
+      api_base: http://127.0.0.1:8791/p/arena/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: tout-arena
+  - model_name: volume
+    litellm_params:
+      model: openai/deepseek/deepseek-v4.1-flash
+      api_base: http://127.0.0.1:8791/p/pirouter/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: volume-pirouter
+  - model_name: tout
+    litellm_params:
+      model: openai/deepseek/deepseek-v4.1-flash
+      api_base: http://127.0.0.1:8791/p/pirouter/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: tout-pirouter
+  - model_name: volume
+    litellm_params:
+      model: openai/flint-latest
+      api_base: http://127.0.0.1:8791/p/silvrai/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: volume-silvrai
+  - model_name: tout
+    litellm_params:
+      model: openai/flint-latest
+      api_base: http://127.0.0.1:8791/p/silvrai/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: tout-silvrai
+  - model_name: volume
+    litellm_params:
+      model: openai/deepseek-v4.1-flash
+      api_base: http://127.0.0.1:8791/p/freeai/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: volume-freeai
+  - model_name: tout
+    litellm_params:
+      model: openai/deepseek-v4.1-flash
+      api_base: http://127.0.0.1:8791/p/freeai/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: tout-freeai
+  - model_name: volume
+    litellm_params:
+      model: openai/deepseek-v4.1-flash
+      api_base: http://127.0.0.1:8791/p/inferaft/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: volume-inferaft
+  - model_name: tout
+    litellm_params:
+      model: openai/deepseek-v4.1-flash
+      api_base: http://127.0.0.1:8791/p/inferaft/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: tout-inferaft
+  - model_name: volume
+    litellm_params:
+      model: openai/intern-s2
+      api_base: http://127.0.0.1:8791/p/intern-ai/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: volume-intern-ai
+  - model_name: tout
+    litellm_params:
+      model: openai/intern-s2
+      api_base: http://127.0.0.1:8791/p/intern-ai/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: tout-intern-ai
+  - model_name: volume
+    litellm_params:
+      model: openai/hy4.1-flash-free
+      api_base: http://127.0.0.1:8791/p/apmix/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: volume-apmix
+  - model_name: tout
+    litellm_params:
+      model: openai/hy4.1-flash-free
+      api_base: http://127.0.0.1:8791/p/apmix/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: tout-apmix
+  - model_name: volume
+    litellm_params:
+      model: openai/minimax-m4
+      api_base: http://127.0.0.1:8791/p/b-ai/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: volume-b-ai
+  - model_name: tout
+    litellm_params:
+      model: openai/minimax-m4
+      api_base: http://127.0.0.1:8791/p/b-ai/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: tout-b-ai
+  - model_name: volume
+    litellm_params:
+      model: openai/deepseek-ai/DeepSeek-V4.1-Flash-1214
+      api_base: http://127.0.0.1:8791/p/sybil/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: volume-sybil
+  - model_name: tout
+    litellm_params:
+      model: openai/deepseek-ai/DeepSeek-V4.1-Flash-1214
+      api_base: http://127.0.0.1:8791/p/sybil/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: tout-sybil
+  - model_name: code
+    litellm_params:
+      model: openai/gpt-6:free
+      api_base: http://127.0.0.1:8791/p/unorouter2/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: code-unorouter2
+  - model_name: volume
+    litellm_params:
+      model: openai/gpt-6:free
+      api_base: http://127.0.0.1:8791/p/unorouter2/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: volume-unorouter2
+  - model_name: tout
+    litellm_params:
+      model: openai/gpt-6:free
+      api_base: http://127.0.0.1:8791/p/unorouter2/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: tout-unorouter2
+  - model_name: code
+    litellm_params:
+      model: openai/@cf/openai/gpt-oss-120b
+      api_base: http://127.0.0.1:8791/p/cloudflare/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: code-cloudflare
+  - model_name: volume
+    litellm_params:
+      model: openai/@cf/openai/gpt-oss-120b
+      api_base: http://127.0.0.1:8791/p/cloudflare/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: volume-cloudflare
+  - model_name: tout
+    litellm_params:
+      model: openai/@cf/openai/gpt-oss-120b
+      api_base: http://127.0.0.1:8791/p/cloudflare/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: tout-cloudflare
+  - model_name: code
+    litellm_params:
+      model: openai/gemini-flash-latest
+      api_base: http://127.0.0.1:8791/p/gemini/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: code-gemini
+  - model_name: volume
+    litellm_params:
+      model: openai/gemini-flash-latest
+      api_base: http://127.0.0.1:8791/p/gemini/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: volume-gemini
+  - model_name: tout
+    litellm_params:
+      model: openai/gemini-flash-latest
+      api_base: http://127.0.0.1:8791/p/gemini/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: tout-gemini
+  - model_name: fort
+    litellm_params:
+      model: openai/gpt-6.3-astra
+      api_base: http://127.0.0.1:8791/p/omniai/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: fort-omniai
+      mode: responses
+  - model_name: volume
+    litellm_params:
+      model: openai/gpt-6.3-astra
+      api_base: http://127.0.0.1:8791/p/omniai/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: volume-omniai
+      mode: responses
+  - model_name: tout
+    litellm_params:
+      model: openai/gpt-6.3-astra
+      api_base: http://127.0.0.1:8791/p/omniai/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: tout-omniai
+      mode: responses
+  - model_name: fort
+    litellm_params:
+      model: openai/gpt-6.3-astra
+      api_base: http://127.0.0.1:8791/p/chatflowsai2/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: fort-chatflowsai2
+      mode: responses
+  - model_name: volume
+    litellm_params:
+      model: openai/gpt-6.3-astra
+      api_base: http://127.0.0.1:8791/p/chatflowsai2/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: volume-chatflowsai2
+      mode: responses
+  - model_name: tout
+    litellm_params:
+      model: openai/gpt-6.3-astra
+      api_base: http://127.0.0.1:8791/p/chatflowsai2/v1
+      api_key: REDACTED
+      rpm: 60
+    model_info:
+      id: tout-chatflowsai2
+      mode: responses
+  - model_name: fort
+    litellm_params:
+      model: openai/gpt-6.3-astra
+      api_base: http://127.0.0.1:8791/p/aethercomputee/v1
+      api_key: REDACTED
+      rpm: 5
+    model_info:
+      id: fort-aethercomputee
+  - model_name: code
+    litellm_params:
+      model: openai/gpt-6.3-astra
+      api_base: http://127.0.0.1:8791/p/aethercomputee/v1
+      api_key: REDACTED
+      rpm: 5
+    model_info:
+      id: code-aethercomputee
+  - model_name: volume
+    litellm_params:
+      model: openai/gpt-6.3-astra
+      api_base: http://127.0.0.1:8791/p/aethercomputee/v1
+      api_key: REDACTED
+      rpm: 5
+    model_info:
+      id: volume-aethercomputee
+  - model_name: tout
+    litellm_params:
+      model: openai/gpt-6.3-astra
+      api_base: http://127.0.0.1:8791/p/aethercomputee/v1
+      api_key: REDACTED
+      rpm: 5
+    model_info:
+      id: tout-aethercomputee
+router_settings:
+  routing_strategy: least-busy
+  num_retries: 3
+  timeout: 180
+  cooldown_time: 60
+  allowed_fails: 1
+  retry_policy:
+    BadRequestErrorRetries: 10
+    AuthenticationErrorRetries: 0
+    TimeoutErrorRetries: 10
+    RateLimitErrorRetries: 10
+    ContentPolicyViolationErrorRetries: 0
+    InternalServerErrorRetries: 10
+  fallbacks:
+    - fort: [code, volume]
+    - code: [volume, fort]
+    - volume: [code, fort]
+    - tout: [fort, code, volume]
+litellm_settings:
+  callbacks: ["usage_logger.handler"]
+  drop_params: true
+  cache: true
+  cache_params:
+    type: local
+    ttl: 3600
+general_settings:
+  master_key: REDACTED
+
+  - model_name: volume
+    litellm_params:
+      model: openai/deepseek-v4.1-flash
+      api_base: http://127.0.0.1:8791/p/ateve/v1
+      api_key: REDACTED
+    model_info:
+      id: volume-ateve
+
+  - model_name: tout
+    litellm_params:
+      model: openai/deepseek-v4.1-flash
+      api_base: http://127.0.0.1:8791/p/ateve/v1
+      api_key: REDACTED
+    model_info:
+      id: tout-ateve
+
+  - model_name: volume
+    litellm_params:
+      model: openai/deepseek-v4.1-flash
+      api_base: http://127.0.0.1:8791/p/farlook/v1
+      api_key: REDACTED
+    model_info:
+      id: volume-farlook
+
+  - model_name: tout
+    litellm_params:
+      model: openai/deepseek-v4.1-flash
+      api_base: http://127.0.0.1:8791/p/farlook/v1
+      api_key: REDACTED
+    model_info:
+      id: tout-farlook
+
+  - model_name: volume
+    litellm_params:
+      model: openai/glm-5.3-flash
+      api_base: http://127.0.0.1:8791/p/kumorouter2/v1
+      api_key: REDACTED
+    model_info:
+      id: volume-kumorouter2
+
+  - model_name: tout
+    litellm_params:
+      model: openai/glm-5.3-flash
+      api_base: http://127.0.0.1:8791/p/kumorouter2/v1
+      api_key: REDACTED
+    model_info:
+      id: tout-kumorouter2
+
+  - model_name: volume
+    litellm_params:
+      model: openai/gpt-6.1-sol
+      api_base: http://127.0.0.1:8791/p/openminds/v1
+      api_key: REDACTED
+    model_info:
+      id: volume-openminds
+
+  - model_name: tout
+    litellm_params:
+      model: openai/gpt-6.1-sol
+      api_base: http://127.0.0.1:8791/p/openminds/v1
+      api_key: REDACTED
+    model_info:
+      id: tout-openminds
+
+  - model_name: volume
+    litellm_params:
+      model: openai/gpt-6.3-astra
+      api_base: http://127.0.0.1:8791/p/jarvisai/v1
+      api_key: REDACTED
+    model_info:
+      id: volume-jarvisai
+
+  - model_name: tout
+    litellm_params:
+      model: openai/gpt-6.3-astra
+      api_base: http://127.0.0.1:8791/p/jarvisai/v1
+      api_key: REDACTED
+    model_info:
+      id: tout-jarvisai
+
+  - model_name: volume
+    litellm_params:
+      model: openai/deepseek-v4.1-flash-free
+      api_base: http://127.0.0.1:8791/p/100milionseek2/v1
+      api_key: REDACTED
+    model_info:
+      id: volume-100milionseek2
+
+  - model_name: tout
+    litellm_params:
+      model: openai/deepseek-v4.1-flash-free
+      api_base: http://127.0.0.1:8791/p/100milionseek2/v1
+      api_key: REDACTED
+    model_info:
+      id: tout-100milionseek2
+
+  - model_name: volume
+    litellm_params:
+      model: openai/claude-opus-5.6
+      api_base: http://127.0.0.1:8791/p/abhibots-opus/v1
+      api_key: REDACTED
+    model_info:
+      id: volume-abhibots-opus
+
+  - model_name: tout
+    litellm_params:
+      model: openai/claude-opus-5.6
+      api_base: http://127.0.0.1:8791/p/abhibots-opus/v1
+      api_key: REDACTED
+    model_info:
+      id: tout-abhibots-opus

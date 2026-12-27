@@ -1,19 +1,19 @@
 # litellm-equipe-config
 
-Configuration **LiteLLM** de l'équipe : **56 fournisseurs, 132 déploiements, 3 groupes** — `fort`, `code`, `volume`.
+Configuration **LiteLLM** de l'équipe : **56 fournisseurs, 56 déploiements, 3 groupes en paliers exclusifs** — `fort`, `code`, `volume`.
 Chaque déploiement passe par le proxy local `http://127.0.0.1:8791/p/<fournisseur>/v1` (qui injecte la clé du coffre ;
 ce dépôt ne contient aucun secret : `api_key: REDACTED`).
 
-## Les 3 groupes
+## Les 3 groupes (1 fournisseur = 1 seul groupe)
 
 | Groupe   | Déploiements | Contenu |
 |----------|--------------|---------|
-| `fort`   | 24 | modèles frontière : Claude Opus 5.6 / Fable 5.1-5.2, GPT-6.3-Astra, GPT-6.1-Sol, Kimi Pro, Qwen3.8-Max, DeepSeek v4-pro, Gemini Flash, Nemotron-3-Ultra, GPT-OSS-120B, GLM-5.3-Flash, MiniMax-M4… |
-| `code`   | 52 | tout `fort` + la famille DeepSeek v4.1 flash (22 fournisseurs) + modèles de code (Coding Router Preview, Qwen4-35B, Intern-S2, Hy4.1-Flash…) |
-| `volume` | 56 | **tous** les fournisseurs (gros volume, pas cher) |
+| `fort`   | 14 | les modèles **top** : Claude Opus 5.6 (×2), Claude Fable 5.1-5.2, GPT-6.3-Astra (×4), GPT-6.1-Sol, Kimi Pro, Qwen3.8-Max, DeepSeek v4-pro, GPT-6, GPT-5.2 |
+| `code`   | 23 | les modèles **moins top** : famille DeepSeek v4.1 flash (22 fournisseurs) + `coding-router-preview` (arena) |
+| `volume` | 19 | les **pires** : flash / mini / petits modèles open / inconnus (Gemini Flash, GLM-5.3-Flash ×3, GPT-OSS-120B ×2, Qwen4-35B ×3, MiniMax-M4 ×2, Nemotron-3-Ultra, Intern-S2, Hy4.1-Flash ×2, Gemma-4-31B, Raon-1-mini, Kado, Flint…) |
 
-L'ancien groupe `tout` (doublon exact de `volume` : mêmes 56 fournisseurs, mêmes modèles) a été supprimé,
-et 14 entrées mal placées après `general_settings` (qui rendaient le YAML invalide) ont été réintégrées.
+L'ancien groupe `tout` (doublon) a été supprimé, et 14 entrées mal placées après `general_settings`
+(qui rendaient le YAML invalide) ont été réintégrées.
 
 ## Bascule rapide et efficace (`router_settings`)
 
@@ -47,7 +47,7 @@ Variables optionnelles : `CODEX_GATEWAY` (dossier du proxy 8791, défaut `~/work
 
 ## Ajouter un fournisseur
 
-Ajouter 3 blocs dans `model_list` (un par groupe voulu), avec le même `api_base` :
+Ajouter 1 bloc dans `model_list`, dans le groupe du palier choisi (`fort` / `code` / `volume` — 1 seul groupe par fournisseur) :
 
 ```yaml
   - model_name: volume

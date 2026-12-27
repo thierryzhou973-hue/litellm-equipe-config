@@ -61,7 +61,6 @@ bash start.sh --watch    # démarre puis lance supervise.sh au premier plan
 
 # surveillance en arrière-plan (chien de garde) :
 setsid nohup bash supervise.sh >> supervise.log 2>&1 < /dev/null &
-```
 
 # TOUT remettre en route d'un coup (après reboot/crash) : pile + tunnel wstunnel + chien de garde :
 bash bootstrap.sh            # ~1 s si tout tourne ; sinon relance ce qui manque

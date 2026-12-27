@@ -22,7 +22,7 @@
 # =====================================================================
 model_list:
 
-  # ─── FORT — modèles top ─── (10 déploiements)
+  # ─── FORT — modèles top ─── (8 déploiements)
   - model_name: fort
     litellm_params:
       model: openai/claude-opus-5-6
@@ -32,23 +32,6 @@ model_list:
       max_retries: 0
     model_info:
       id: fort-abhibots
-  - model_name: fort
-    litellm_params:
-      model: openai/claude-opus-5.6
-      api_base: http://127.0.0.1:8791/p/abhibots-opus/v1
-      api_key: REDACTED
-      max_retries: 0
-    model_info:
-      id: fort-abhibots-opus
-  - model_name: fort
-    litellm_params:
-      model: openai/gpt-6.3-astra
-      api_base: http://127.0.0.1:8791/p/aethercomputee/v1
-      api_key: REDACTED
-      rpm: 5
-      max_retries: 0
-    model_info:
-      id: fort-aethercomputee
   - model_name: fort
     litellm_params:
       model: openai/claude-fable-5.2
@@ -111,7 +94,7 @@ model_list:
     model_info:
       id: fort-openrouter
 
-  # ─── CODE — modèles moins top ─── (27 déploiements)
+  # ─── CODE — modèles moins top ─── (24 déploiements)
   - model_name: code
     litellm_params:
       model: openai/deepseek-v4.1-flash-free
@@ -123,14 +106,6 @@ model_list:
       id: code-100milionseek
   - model_name: code
     litellm_params:
-      model: openai/deepseek-v4.1-flash-free
-      api_base: http://127.0.0.1:8791/p/100milionseek2/v1
-      api_key: REDACTED
-      max_retries: 0
-    model_info:
-      id: code-100milionseek2
-  - model_name: code
-    litellm_params:
       model: openai/coding-router-preview
       api_base: http://127.0.0.1:8791/p/arena/v1
       api_key: REDACTED
@@ -138,14 +113,6 @@ model_list:
       max_retries: 0
     model_info:
       id: code-arena
-  - model_name: code
-    litellm_params:
-      model: openai/deepseek-v4.1-flash
-      api_base: http://127.0.0.1:8791/p/ateve/v1
-      api_key: REDACTED
-      max_retries: 0
-    model_info:
-      id: code-ateve
   - model_name: code
     litellm_params:
       model: openai/deepseek-v4.1-flash
@@ -191,14 +158,6 @@ model_list:
       max_retries: 0
     model_info:
       id: code-experientiallabs
-  - model_name: code
-    litellm_params:
-      model: openai/deepseek-v4.1-flash
-      api_base: http://127.0.0.1:8791/p/farlook/v1
-      api_key: REDACTED
-      max_retries: 0
-    model_info:
-      id: code-farlook
   - model_name: code
     litellm_params:
       model: openai/deepseek-v4.1-flash
@@ -354,7 +313,7 @@ model_list:
     model_info:
       id: code-xkiro
 
-  # ─── VOLUME — les pires modèles ─── (19 déploiements)
+  # ─── VOLUME — les pires modèles ─── (18 déploiements)
   - model_name: volume
     litellm_params:
       model: openai/hy4.1-flash-free
@@ -447,14 +406,6 @@ model_list:
       id: volume-kitani
   - model_name: volume
     litellm_params:
-      model: openai/glm-5.3-flash
-      api_base: http://127.0.0.1:8791/p/kumorouter2/v1
-      api_key: REDACTED
-      max_retries: 0
-    model_info:
-      id: volume-kumorouter2
-  - model_name: volume
-    litellm_params:
       model: openai/zai-org/glm-5.3-flash
       api_base: http://127.0.0.1:8791/p/munito/v1
       api_key: REDACTED
@@ -525,11 +476,21 @@ model_list:
       max_retries: 0
     model_info:
       id: volume-uncensoredlabs
+
+  # ─── SECOURS — toujours disponible (dernier recours local, réponse instantanée sans réseau) ───
+  - model_name: secours
+    litellm_params:
+      model: openai/gpt-4o-mini
+      api_key: REDACTED
+      mock_response: "Secours local LiteLLM : tous les fournisseurs sont momentanément indisponibles. Réessaie dans quelques secondes."
+    model_info:
+      id: secours-local
+
 router_settings:
   routing_strategy: simple-shuffle        # pas de Redis requis, répartition aléatoire = étale les pannes
   enable_weighted_failover: true          # échec retryable → re-pick immédiat dans le même groupe
   num_retries: 3                          # tentatives intra-groupe (re-pick à chaque essai)
-  max_fallbacks: 5                        # plafond de bascules (intra + inter-groupes)
+  max_fallbacks: 9                        # plafond de bascules (intra + inter-groupes, cycle permuté)
   timeout: 60                             # coupe un fournisseur muet au bout de 60 s
   stream_timeout: 30                      # idem pour le streaming (temps avant le 1er chunk)
   retry_after: 0                          # aucun délai d'attente avant de retenter
@@ -547,25 +508,24 @@ router_settings:
     InternalServerErrorAllowedFails: 1
     ServiceUnavailableErrorAllowedFails: 1
     BadGatewayErrorAllowedFails: 1
-  retry_policy:                           # nb de retries par type d'erreur (fin des 10 retries qui bloquent)
-    DefaultRetries: 1
-    RateLimitErrorRetries: 1
-    TimeoutErrorRetries: 1
-    InternalServerErrorRetries: 1
-    ServiceUnavailableErrorRetries: 1
-    BadGatewayErrorRetries: 1
+  retry_policy:                           # nb de retries par type d'erreur (1 retry = nouveau tirage dans le même groupe)
+    DefaultRetries: 4                     # couvre aussi les 502 BadGateway (fournisseurs sans clé / injoignables)
+    RateLimitErrorRetries: 4
+    TimeoutErrorRetries: 2
+    InternalServerErrorRetries: 3
+    ServiceUnavailableErrorRetries: 3
     AuthenticationErrorRetries: 0
     BadRequestErrorRetries: 0
     ContentPolicyViolationErrorRetries: 0
     NotFoundErrorRetries: 0
-  fallbacks:                              # chaîne de secours croisée entre les 3 groupes
-    - fort: [code, volume]
-    - code: [volume, fort]
-    - volume: [code, fort]
+  fallbacks:                              # chaîne de secours croisée : ... → secours (réponse locale, jamais d'erreur)
+    - fort: [code, volume, secours]
+    - code: [volume, fort, secours]
+    - volume: [code, fort, secours]
   context_window_fallbacks:               # même chaîne si la requête dépasse la fenêtre du modèle
-    - fort: [code, volume]
-    - code: [volume, fort]
-    - volume: [code, fort]
+    - fort: [code, volume, secours]
+    - code: [volume, fort, secours]
+    - volume: [code, fort, secours]
 
 litellm_settings:
   drop_params: true
@@ -577,3 +537,9 @@ litellm_settings:
 
 general_settings:
   master_key: REDACTED
+  # ─── Santé des fournisseurs : sonde toutes les 2 min, route UNIQUEMENT vers les déploiements sains ───
+  background_health_checks: true            # sonde chaque déploiement en arrière-plan
+  health_check_interval: 120                # secondes entre deux passes
+  health_check_concurrency: 12              # sondes simultanées max (56 déploiements)
+  enable_health_check_routing: true         # les déploiements morts (sans clé, en panne) sont écartés du tirage
+  health_check_ignore_transient_errors: true  # 429 / timeout = transitoire ≠ mort

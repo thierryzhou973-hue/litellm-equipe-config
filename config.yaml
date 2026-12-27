@@ -518,14 +518,14 @@ router_settings:
     BadRequestErrorRetries: 0
     ContentPolicyViolationErrorRetries: 0
     NotFoundErrorRetries: 0
-  fallbacks:                              # chaîne de secours croisée : ... → secours (réponse locale, jamais d'erreur)
-    - fort: [code, volume, secours]
-    - code: [volume, fort, secours]
-    - volume: [code, fort, secours]
+  fallbacks:                              # chaîne croisée SANS mock : une vraie panne doit échouer (→ blocked, retry) pas produire un faux succès
+    - fort: [code, volume]
+    - code: [volume, fort]
+    - volume: [code, fort]
   context_window_fallbacks:               # même chaîne si la requête dépasse la fenêtre du modèle
-    - fort: [code, volume, secours]
-    - code: [volume, fort, secours]
-    - volume: [code, fort, secours]
+    - fort: [code, volume]
+    - code: [volume, fort]
+    - volume: [code, fort]
 
 litellm_settings:
   drop_params: true

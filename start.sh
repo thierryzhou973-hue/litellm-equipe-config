@@ -73,9 +73,16 @@ if ! vivant http://127.0.0.1:4000/health/liveliness 3; then
   fi
   [ -z "$MODE" ] && journal "LiteLLM 4000 : démarrage"
   tuer "$ETAT/litellm.pid" "litellm --config"
-  setsid bash -c 'echo $$ > "$1"; cd "$2" || exit 1; shift 2; exec "$@"' _ \
-    "$ETAT/litellm.pid" "$DIR" "$LITELLM" --config "$DIR/config.yaml" --host 127.0.0.1 --port 4000 \
-    >> "$DIR/logs/litellm.log" 2>&1 < /dev/null &
+  if [ -n "${COFFRE:-}" ] && [ -f "$COFFRE" ]; then
+    # via le coffre : injecte LITELLM_MASTER_KEY dans l'environnement (master_key: os.environ/LITELLM_MASTER_KEY)
+    setsid bash -c 'echo $$ > "$1"; cd "$2" || exit 1; shift 2; exec "$@"' _ \
+      "$ETAT/litellm.pid" "$DIR" python3 "$COFFRE" --exec -- "$LITELLM" --config "$DIR/config.yaml" --host 127.0.0.1 --port 4000 \
+      >> "$DIR/logs/litellm.log" 2>&1 < /dev/null &
+  else
+    setsid bash -c 'echo $$ > "$1"; cd "$2" || exit 1; shift 2; exec "$@"' _ \
+      "$ETAT/litellm.pid" "$DIR" "$LITELLM" --config "$DIR/config.yaml" --host 127.0.0.1 --port 4000 \
+      >> "$DIR/logs/litellm.log" 2>&1 < /dev/null &
+  fi
   attendre http://127.0.0.1:4000/health/liveliness 90 "LiteLLM 4000" || exit 1
   [ -z "$MODE" ] && journal "LiteLLM 4000 : prêt"
 fi

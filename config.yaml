@@ -536,7 +536,7 @@ litellm_settings:
     ttl: 3600
 
 general_settings:
-  master_key: REDACTED
+  master_key: os.environ/LITELLM_MASTER_KEY   # clé du coffre 0600 (jamais dans le dépôt) — c'est le token qu'envoient les agents Paperclip
   # ─── Santé des fournisseurs : sonde toutes les 2 min, route UNIQUEMENT vers les déploiements sains ───
   background_health_checks: true            # sonde chaque déploiement en arrière-plan
   health_check_interval: 120                # secondes entre deux passes

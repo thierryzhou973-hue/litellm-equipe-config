@@ -8,8 +8,8 @@ ce dépôt ne contient aucun secret : `api_key: REDACTED`).
 
 | Groupe   | Déploiements | Contenu |
 |----------|--------------|---------|
-| `fort`   | 14 | les modèles **top** : Claude Opus 5.6 (×2), Claude Fable 5.1-5.2, GPT-6.3-Astra (×4), GPT-6.1-Sol, Kimi Pro, Qwen3.8-Max, DeepSeek v4-pro, GPT-6, GPT-5.2 |
-| `code`   | 23 | les modèles **moins top** : famille DeepSeek v4.1 flash (22 fournisseurs) + `coding-router-preview` (arena) |
+| `fort`   | 10 | les modèles **top** : Claude Opus 5.6 (×2), Claude Fable 5.1-5.2, GPT-6.3-Astra (×4), GPT-6.1-Sol, Kimi Pro |
+| `code`   | 27 | les modèles **moins top** : famille DeepSeek v4.1 flash (22 fournisseurs) + `coding-router-preview` (arena) + GPT-6, GPT-5.2, Qwen3.8-Max, DeepSeek v4-pro (rétrogradés de `fort`) |
 | `volume` | 19 | les **pires** : flash / mini / petits modèles open / inconnus (Gemini Flash, GLM-5.3-Flash ×3, GPT-OSS-120B ×2, Qwen4-35B ×3, MiniMax-M4 ×2, Nemotron-3-Ultra, Intern-S2, Hy4.1-Flash ×2, Gemma-4-31B, Raon-1-mini, Kado, Flint…) |
 
 L'ancien groupe `tout` (doublon) a été supprimé, et 14 entrées mal placées après `general_settings`

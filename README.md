@@ -63,6 +63,20 @@ bash start.sh --watch    # démarre puis lance supervise.sh au premier plan
 setsid nohup bash supervise.sh >> supervise.log 2>&1 < /dev/null &
 ```
 
+# TOUT remettre en route d'un coup (après reboot/crash) : pile + tunnel wstunnel + chien de garde :
+bash bootstrap.sh            # ~1 s si tout tourne ; sinon relance ce qui manque
+bash bootstrap.sh --status   # état complet : 8791, 4000, wstunnel/gateway, supervise
+
+# brique tunnel seule (préfixe + URL dans .etat/wstunnel_prefix, 0600, hors git) :
+bash tunnel.sh ensure        # (re)lance wstunnel si absent ou zombie (gateway 502)
+bash tunnel.sh status
+```
+
+`master_key` de LiteLLM lit `os.environ/LITELLM_MASTER_KEY` (aucune clé dans le dépôt) : `start.sh`
+lance LiteLLM via `coffre.py --exec` (coffre 0600 `bench-frameworks/.env`). Cette clé est **le token
+que Paperclip envoie** au gateway (capturé sur 4000) — si la connexion Paperclip change de clé,
+recapturer et remettre `LITELLM_MASTER_KEY` à la nouvelle valeur (fichier 600, jamais commitée).
+
 `start.sh` trouve tout seul le proxy (`CODEX_GATEWAY` sinon `../agno-equipe-complete/litellm` ou
 `/home/user/Doubao/chats/*/agno-equipe-complete/litellm`, sinon `~/workspace/codex-gateway`),
 le coffre (`coffre.py`, chargé via `--exec` pour injecter les clés sans les afficher) et le binaire

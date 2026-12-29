@@ -76,6 +76,7 @@ model_list:
       max_retries: 0
     model_info:
       id: fort-omniai
+      mode: responses
   - model_name: fort
     litellm_params:
       model: openai/gpt-6.1-sol
@@ -93,6 +94,26 @@ model_list:
       max_retries: 0
     model_info:
       id: fort-openrouter
+  - model_name: fort
+    litellm_params:
+      model: openai/gpt-6.3-astra
+      api_base: http://127.0.0.1:8791/p/xingchiapi/v1
+      api_key: REDACTED
+      rpm: 60
+      max_retries: 0
+    model_info:
+      id: fort-xingchiapi
+      mode: responses
+  - model_name: fort
+    litellm_params:
+      model: openai/gpt-6-sol
+      api_base: http://127.0.0.1:8791/p/xingchiapi/v1
+      api_key: REDACTED
+      rpm: 60
+      max_retries: 0
+    model_info:
+      id: fort-xingchiapi-sol
+      mode: responses
 
   # ─── CODE — modèles moins top ─── (24 déploiements)
   - model_name: code
